@@ -1,0 +1,370 @@
+﻿DQW2310001-BE
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-BE_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-BE_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-BE_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-BE_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-BE_5.jpg
+
+DQW2310001-BK
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-BK_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-BK_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-BK_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-BK_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-BK_5.jpg
+
+DQW2310001-DB
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-DB_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-DB_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-DB_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-DB_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-DB_5.jpg
+
+DQW2310001-KI-S
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-KI-S_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-KI-S_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-KI-S_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-KI-S_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-KI-S_5.jpg
+
+DQW2310001-LB
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-LB_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-LB_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-LB_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-LB_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-LB_5.jpg
+
+DQW2310001-RD
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-RD_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-RD_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-RD_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-RD_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-RD_5.jpg
+
+DQW2310001-RP-S
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-RP-S_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-RP-S_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-RP-S_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-RP-S_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-RP-S_5.jpg
+
+DQW2310001-WE
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-WE_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-WE_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-WE_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-WE_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DQW2310001-WE_5.jpg
+
+DWJ2511303
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_5.jpg
+
+DWJ2511303_BKA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_BKA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_BKA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_BKA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_BKA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_BKA_5.jpg
+
+DWJ2511303_BYA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_BYA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_BYA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_BYA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_BYA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_BYA_5.jpg
+
+DWJ2511303_CLA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_CLA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_CLA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_CLA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_CLA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_CLA_5.jpg
+
+DWJ2511303_NBA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_NBA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_NBA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_NBA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_NBA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_NBA_5.jpg
+
+DWJ2511303_ORA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_ORA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_ORA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_ORA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_ORA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_ORA_5.jpg
+
+DWJ2511303_WRA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_WRA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_WRA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_WRA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_WRA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2511303_WRA_5.jpg
+
+DWJ2605315_BKA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_BKA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_BKA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_BKA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_BKA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_BKA_5.jpg
+
+DWJ2605315_NBA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_NBA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_NBA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_NBA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_NBA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_NBA_5.jpg
+
+DWJ2605315_OGA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_OGA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_OGA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_OGA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_OGA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_OGA_5.jpg
+
+DWJ2605315_WEB
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_WEB_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_WEB_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_WEB_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_WEB_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_WEB_5.jpg
+
+DWJ2605315_WRA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_WRA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_WRA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_WRA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_WRA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWJ2605315_WRA_5.jpg
+
+DWP2409922_BKA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_BKA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_BKA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_BKA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_BKA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_BKA_5.jpg
+
+DWP2409922_FBA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_FBA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_FBA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_FBA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_FBA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_FBA_5.jpg
+
+DWP2409922_MPA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_MPA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_MPA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_MPA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_MPA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_MPA_5.jpg
+
+DWP2409922_OEA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_OEA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_OEA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_OEA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_OEA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_OEA_5.jpg
+
+DWP2409922_PAA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_PAA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_PAA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_PAA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_PAA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_PAA_5.jpg
+
+DWP2409922_RVA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_RVA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_RVA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_RVA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_RVA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_RVA_5.jpg
+
+DWP2409922_SBA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_SBA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_SBA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_SBA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_SBA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_SBA_5.jpg
+
+DWP2409922_SVA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_SVA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_SVA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_SVA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_SVA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_SVA_5.jpg
+
+DWP2409922_YWA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_YWA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_YWA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_YWA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_YWA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409922_YWA_5.jpg
+
+DWP2409923_BKA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_BKA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_BKA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_BKA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_BKA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_BKA_5.jpg
+
+DWP2409923_BKD
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_BKD_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_BKD_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_BKD_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_BKD_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_BKD_5.jpg
+
+DWP2409923_CYA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_CYA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_CYA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_CYA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_CYA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_CYA_5.jpg
+
+DWP2409923_MPA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_MPA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_MPA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_MPA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_MPA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_MPA_5.jpg
+
+DWP2409923_NBA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_NBA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_NBA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_NBA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_NBA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_NBA_5.jpg
+
+DWP2409923_OEA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_OEA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_OEA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_OEA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_OEA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_OEA_5.jpg
+
+DWP2409923_PAA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_PAA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_PAA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_PAA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_PAA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_PAA_5.jpg
+
+DWP2409923_PKA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_PKA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_PKA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_PKA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_PKA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_PKA_5.jpg
+
+DWP2409923_PPA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_PPA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_PPA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_PPA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_PPA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_PPA_5.jpg
+
+DWP2409923_RBA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_RBA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_RBA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_RBA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_RBA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_RBA_5.jpg
+
+DWP2409923_SBA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_SBA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_SBA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_SBA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_SBA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_SBA_5.jpg
+
+DWP2409923_YWA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_YWA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_YWA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_YWA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_YWA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/DWP2409923_YWA_5.jpg
+
+NZW2112002-AT
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-AT_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-AT_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-AT_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-AT_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-AT_5.jpg
+
+NZW2112002-BE
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-BE_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-BE_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-BE_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-BE_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-BE_5.jpg
+
+NZW2112002-BK
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-BK_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-BK_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-BK_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-BK_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-BK_5.jpg
+
+NZW2112002-DG
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-DG_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-DG_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-DG_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-DG_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-DG_5.jpg
+
+NZW2112002-NB
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-NB_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-NB_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-NB_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-NB_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-NB_5.jpg
+
+NZW2112002-WE
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-WE_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-WE_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-WE_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-WE_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/NZW2112002-WE_5.jpg
+
+TWC2509369_BRA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWC2509369_BRA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWC2509369_BRA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWC2509369_BRA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWC2509369_BRA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWC2509369_BRA_5.jpg
+
+TWC2509369_LBA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWC2509369_LBA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWC2509369_LBA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWC2509369_LBA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWC2509369_LBA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWC2509369_LBA_5.jpg
+
+TWC2510301_BLA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWC2510301_BLA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWC2510301_BLA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWC2510301_BLA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWC2510301_BLA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWC2510301_BLA_5.jpg
+
+TWJ2403053_BKA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWJ2403053_BKA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWJ2403053_BKA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWJ2403053_BKA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWJ2403053_BKA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWJ2403053_BKA_5.jpg
+
+TWJ2403053_GNA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWJ2403053_GNA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWJ2403053_GNA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWJ2403053_GNA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWJ2403053_GNA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWJ2403053_GNA_5.jpg
+
+TWJ2405010_BKA
+1	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWJ2405010_BKA_1.jpg
+2	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWJ2405010_BKA_2.jpg
+3	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWJ2405010_BKA_3.jpg
+4	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWJ2405010_BKA_4.jpg
+5	https://raw.githubusercontent.com/yongniliu9-droid/Qianmai-Apparel-Images-2026-11-27/refs/heads/main/TWJ2405010_BKA_5.jpg
